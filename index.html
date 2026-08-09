@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Vaishnavi Sundaraganapathi — Data Scientist & ML Engineer specialising in production ML pipelines and scalable data solutions." />
+  <title>Vaishnavi S | Data Scientist & ML Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">VS</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about"        onclick="closeMobileMenu()">About</a>
+    <a href="#experience"   onclick="closeMobileMenu()">Experience</a>
+    <a href="#education"    onclick="closeMobileMenu()">Education</a>
+    <a href="#projects"     onclick="closeMobileMenu()">Projects</a>
+    <a href="#skills"       onclick="closeMobileMenu()">Skills</a>
+    <a href="#publications" onclick="closeMobileMenu()">Publications</a>
+    <a href="#contact"      onclick="closeMobileMenu()">Contact</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Michigan, USA &nbsp;·&nbsp; svaishna@msu.edu</p>
+        <h1 class="hero-name">Vaishnavi Sundaraganapathi</h1>
+        <p class="hero-role">Data Scientist &amp; ML Engineer</p>
+        <p class="hero-summary">Master's student in Data Science at Michigan State University with 2+ years of industry experience building production ML pipelines, scalable data systems, and agentic AI applications.</p>
+
+        <div class="hero-actions">
+          <a href="https://drive.google.com/file/d/18XCnhKpGBuFOyPkQ66X84FI668Jf3Fna/view?usp=drive_link" target="_blank" rel="noopener" class="btn-primary">View Resume</a>
+          <a href="#contact" class="btn-text">Get in touch →</a>
+        </div>
+
+        <div class="hero-socials">
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/vaishnavisundaraganapathi/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5V8h3v11zM6.5 6.73C5.53 6.73 4.75 5.95 4.75 5s.78-1.73 1.75-1.73S8.25 4.05 8.25 5s-.78 1.73-1.75 1.73zM20 19h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.88 0-2.16 1.46-2.16 2.97V19h-3V8h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V19z"/></svg>
+            LinkedIn
+          </a>
+          <!-- GitHub -->
+          <a href="https://github.com/vaishnavi-1328" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <!-- Medium -->
+          <a href="https://medium.com/@vaishnavi.sundaraganapathi1328" target="_blank" rel="noopener" aria-label="Medium">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
+            Medium
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <img src="assets/photo.jpg" alt="Vaishnavi Sundaraganapathi" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="section-alt">
+  <div class="container">
+    <p class="section-eyebrow">About</p>
+    <h2 class="section-heading">Background</h2>
+
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; max-width: 800px;">
+      <div>
+        <p style="font-size:0.95rem; color:var(--text-muted); line-height:1.8; margin-bottom:16px;">
+          Masters student in Data Science at Michigan State University with experience in building production ML pipelines and deployments. I work on high-dimensional data preprocessing systems in Python, with experience in statistical data processing and building ML models deployed in real-time production environments.
+        </p>
+        <p style="font-size:0.95rem; color:var(--text-muted); line-height:1.8;">
+          Master's-level training in statistical inference, machine learning, and optimization. Hands-on experience designing iterative model improvement frameworks, representation learning approaches, and scalable data pipelines across large complex datasets.
+        </p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px;">
+          <div style="border:1px solid var(--border); border-radius:4px; padding:20px; text-align:center;">
+            <div style="font-family:'Lora',serif; font-size:1.8rem; font-weight:700; color:var(--text); margin-bottom:4px;">3.83</div>
+            <div style="font-family:'Inter',sans-serif; font-size:0.75rem; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.08em;">GPA</div>
+          </div>
+          <div style="border:1px solid var(--border); border-radius:4px; padding:20px; text-align:center;">
+            <div style="font-family:'Lora',serif; font-size:1.8rem; font-weight:700; color:var(--text); margin-bottom:4px;">2+</div>
+            <div style="font-family:'Inter',sans-serif; font-size:0.75rem; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.08em;">Years exp.</div>
+          </div>
+          <div style="border:1px solid var(--border); border-radius:4px; padding:20px; text-align:center;">
+            <div style="font-family:'Lora',serif; font-size:1.8rem; font-weight:700; color:var(--text); margin-bottom:4px;">10+</div>
+            <div style="font-family:'Inter',sans-serif; font-size:0.75rem; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.08em;">Projects</div>
+          </div>
+          <div style="border:1px solid var(--border); border-radius:4px; padding:20px; text-align:center;">
+            <div style="font-family:'Lora',serif; font-size:1.8rem; font-weight:700; color:var(--text); margin-bottom:4px;">2</div>
+            <div style="font-family:'Inter',sans-serif; font-size:0.75rem; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.08em;">Publications</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience">
+  <div class="container">
+    <p class="section-eyebrow">Experience</p>
+    <h2 class="section-heading">Where I've Worked</h2>
+
+    <div class="exp-list">
+
+      <!-- BorgWarner -->
+      <div class="exp-item">
+        <div class="exp-left">
+          <img src="assets/logos/Borgwarner_logo.png" alt="BorgWarner" class="exp-logo" />
+          <p class="exp-company">BorgWarner</p>
+          <p class="exp-period">Oct 2025 – Present</p>
+        </div>
+        <div class="exp-right">
+          <h3 class="exp-role">Data Science Intern</h3>
+          <ul class="exp-bullets">
+            <li>Designed and implemented a multi-agent active learning pipeline using Python and LangGraph to iteratively extract, validate, and refine data from multi-source inputs — each cycle builds PPT presentations for stakeholders, reducing 8 hours of research to 5 minutes</li>
+            <li>Developed a solar energy prediction model using historic data, deployed XGBoost Tweedie model in real-time to estimate daily solar energy for powering electric cars on campus</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">XGBoost</span><span class="tag">Neural Networks</span><span class="tag">GLMs</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MSU Data Science -->
+      <div class="exp-item">
+        <div class="exp-left">
+          <img src="assets/logos/collegeOfEngineering_logo.jpg" alt="Michigan State University" class="exp-logo" />
+          <p class="exp-company">Michigan State University</p>
+          <p class="exp-period">Jun 2025 – Jan 2026</p>
+        </div>
+        <div class="exp-right">
+          <h3 class="exp-role">Research Assistant – Data Science</h3>
+          <ul class="exp-bullets">
+            <li>Built a chatbot with LLM fine-tuned on agricultural data; performed A/B testing using Bayesian analysis</li>
+            <li>Performed statistical analysis of carbon flux data for soil health prediction; built Android chatbot app for data collection and personalized predictions</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="tag">LLM</span><span class="tag">Bayesian Analysis</span><span class="tag">A/B Testing</span><span class="tag">Android</span><span class="tag">Statistical Analysis</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MSU Computer Vision -->
+      <div class="exp-item">
+        <div class="exp-left">
+          <img src="assets/logos/MSU_College_of_verterinary_science.jpeg" alt="Michigan State University" class="exp-logo" />
+          <p class="exp-company">Michigan State University</p>
+          <p class="exp-period">Jun 2025 – Oct 2025</p>
+        </div>
+        <div class="exp-right">
+          <h3 class="exp-role">Research Assistant – Computer Vision</h3>
+          <ul class="exp-bullets">
+            <li>Developed bird counting system using Gaussian filtering, motion detection, and edge detection with background filters to accurately identify and count birds in video feeds</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="tag">Computer Vision</span><span class="tag">Gaussian Filtering</span><span class="tag">Motion Detection</span><span class="tag">Edge Detection</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Boeing -->
+      <div class="exp-item">
+        <div class="exp-left">
+          <img src="assets/logos/Boeing-Logo.png" alt="Boeing" class="exp-logo" />
+          <p class="exp-company">Boeing</p>
+          <p class="exp-period">Jul 2022 – Aug 2024</p>
+        </div>
+        <div class="exp-right">
+          <h3 class="exp-role">Data Engineer</h3>
+          <ul class="exp-bullets">
+            <li>Built and maintained scalable ML classification pipelines over 5M+ daily records on Azure Databricks using Python and PySpark</li>
+            <li>Implemented MLflow-based model monitoring and experiment tracking to benchmark model variants and manage training lifecycle</li>
+            <li>Designed blue-green deployment strategy ensuring 96% uptime; reduced model deployment cycle time by 85% through CI/CD automation</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="tag">Azure Databricks</span><span class="tag">PySpark</span><span class="tag">MLflow</span><span class="tag">CI/CD</span><span class="tag">Python</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dutchview -->
+      <div class="exp-item">
+        <div class="exp-left">
+          <img src="assets/logos/DutchView-Logo-1-464x309.png" alt="Dutchview" class="exp-logo" />
+          <p class="exp-company">Dutchview</p>
+          <p class="exp-period">Feb 2022 – Jul 2022</p>
+        </div>
+        <div class="exp-right">
+          <h3 class="exp-role">Intern</h3>
+          <ul class="exp-bullets">
+            <li>Built web pages and gained full-stack experience in JavaScript, HTML, and npm</li>
+            <li>Performed A/B testing on customer datasets; built Power BI dashboards for performance analysis</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">npm</span><span class="tag">Power BI</span><span class="tag">A/B Testing</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EDUCATION ===================== -->
+<section id="education" class="section-alt">
+  <div class="container">
+    <p class="section-eyebrow">Education</p>
+    <h2 class="section-heading">Academic Background</h2>
+
+    <div class="edu-list">
+
+      <div class="edu-item">
+        <h3 class="edu-degree">Master of Science in Data Science</h3>
+        <p class="edu-institution">Michigan State University</p>
+        <p class="edu-meta">Expected May 2026 &nbsp;·&nbsp; GPA 3.833</p>
+        <div class="edu-courses">
+          <span class="tag">Deep Learning</span><span class="tag">Machine Learning</span><span class="tag">Statistical Inference</span><span class="tag">Representation Learning</span><span class="tag">Operations Research</span><span class="tag">Optimization</span>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <h3 class="edu-degree">Bachelor of Engineering in Information Science</h3>
+        <p class="edu-institution">Ramaiah Institute of Technology</p>
+        <p class="edu-meta">Graduated Feb 2023 &nbsp;·&nbsp; GPA 3.86</p>
+        <div class="edu-courses">
+          <span class="tag">Computer Science Fundamentals</span><span class="tag">Data Structures</span><span class="tag">Algorithms</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects">
+  <div class="container">
+    <p class="section-eyebrow">Work</p>
+    <h2 class="section-heading">Selected Projects</h2>
+
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="ml">ML / AI</button>
+      <button class="filter-btn" data-filter="data-eng">Data Engineering</button>
+      <button class="filter-btn" data-filter="cv">Computer Vision</button>
+      <button class="filter-btn" data-filter="nlp">NLP / LLM</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <!-- Corewell Healthcare -->
+      <div class="project-card" data-tags="ml data-eng">
+        <div class="project-thumb">
+          <img src="assets/projects/healthcare-analytics.png" alt="Corewell Healthcare Analytics Platform" />
+        </div>
+        <div class="project-body">
+          <p class="project-date">May 2025</p>
+          <h3 class="project-title">Corewell Healthcare Analytics Platform</h3>
+          <p class="project-desc">Comprehensive Tableau analytics platform comparing funding information across institutions. Text analysis with BERT and TF-IDF achieving 92% accuracy in funding categorisation.</p>
+          <div class="project-tech">
+            <span class="tag">Tableau</span><span class="tag">BERT</span><span class="tag">TF-IDF</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vaishnavi-1328/capstone" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+            <a href="https://capstonestt890.streamlit.app" target="_blank" rel="noopener" class="project-link">Live Demo →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Yelp Recommendation -->
+      <div class="project-card" data-tags="ml nlp">
+        <div class="project-thumb">
+          <img src="assets/projects/yelp-recommendation.png" alt="Yelp Recommendation System" />
+        </div>
+        <div class="project-body">
+          <p class="project-date">Jan 2026</p>
+          <h3 class="project-title">Yelp Recommendation System</h3>
+          <p class="project-desc">Hybrid recommendation engine using Graph Neural Networks and Bayesian Neural Networks. Embedded reviews into ChromaDB vector space for feature-based recommendations.</p>
+          <div class="project-tech">
+            <span class="tag">GNN</span><span class="tag">Bayesian NN</span><span class="tag">ChromaDB</span><span class="tag">PyTorch</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vaishnavi-1328/Restaurant_recommender" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+            <a href="https://restaurantpick.streamlit.app" target="_blank" rel="noopener" class="project-link">Live Demo →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Solar Energy -->
+      <div class="project-card" data-tags="ml data-eng">
+        <div class="project-thumb">
+          <img src="assets/projects/solar-energy.png" alt="Solar Energy Prediction" />
+        </div>
+        <div class="project-body">
+          <p class="project-date">2025</p>
+          <h3 class="project-title">Solar Energy Prediction Model</h3>
+          <p class="project-desc">Real-time XGBoost Tweedie model estimating daily solar energy generation for powering electric vehicles on campus. Also benchmarked Neural Network and GLM models.</p>
+          <div class="project-tech">
+            <span class="tag">XGBoost</span><span class="tag">Neural Networks</span><span class="tag">GLMs</span>
+          </div>
+          <div class="project-links"></div>
+        </div>
+      </div>
+
+      <!-- Agricultural Chatbot -->
+      <div class="project-card" data-tags="nlp ml">
+        <div class="project-thumb">
+          <img src="assets/projects/agricultural-chatbot.png" alt="Agricultural Chatbot" />
+        </div>
+        <div class="project-body">
+          <p class="project-date">2025</p>
+          <h3 class="project-title">Agricultural Chatbot</h3>
+          <p class="project-desc">Fine-tuned LLM on agricultural data for soil health predictions. A/B tested with Bayesian analysis. Built Android app for data collection and personalised recommendations.</p>
+          <div class="project-tech">
+            <span class="tag">LLM</span><span class="tag">Fine-tuning</span><span class="tag">Bayesian A/B</span><span class="tag">Android</span>
+          </div>
+          <div class="project-links"></div>
+        </div>
+      </div>
+
+      <!-- Image to DXF -->
+      <div class="project-card" data-tags="cv ml nlp">
+        <div class="project-thumb">
+          <img src="assets/projects/image-to-dxf.png" alt="Image to DXF Converter" />
+        </div>
+        <div class="project-body">
+          <p class="project-date">2025</p>
+          <h3 class="project-title">Image to DXF Converter</h3>
+          <p class="project-desc">Built with Agentic AI using Claude Code. Edge detection identifies patterns and generates laser-ready DXF files via AutoCAD MCP server for laser cutting applications.</p>
+          <div class="project-tech">
+            <span class="tag">Agentic AI</span><span class="tag">Claude Code</span><span class="tag">Computer Vision</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vaishnavi-1328/Image-to-DXF" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+            <a href="https://img-dxf.streamlit.app" target="_blank" rel="noopener" class="project-link">Live Demo →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- March Madness -->
+      <div class="project-card" data-tags="ml">
+        <div class="project-thumb">
+          <img src="assets/projects/march-madness.png" alt="March Madness Predictor" />
+        </div>
+        <div class="project-body">
+          <p class="project-date">2026</p>
+          <h3 class="project-title">March Madness Predictor</h3>
+          <p class="project-desc">Predicting NCAA tournament outcomes using machine learning models and historical tournament data.</p>
+          <div class="project-tech">
+            <span class="tag">Python</span><span class="tag">ML</span><span class="tag">Sports Analytics</span>
+          </div>
+          <div class="project-links"></div>
+        </div>
+      </div>
+
+      <!-- Bird Counting -->
+      <div class="project-card" data-tags="cv">
+        <div class="project-thumb">
+          <img src="assets/projects/bird-counting.png" alt="Bird Identification and Counting" />
+        </div>
+        <div class="project-body">
+          <p class="project-date">2025</p>
+          <h3 class="project-title">Bird Identification &amp; Counting System</h3>
+          <p class="project-desc">Automated bird counting in video feeds using Gaussian filtering, motion detection, and edge detection with background filters.</p>
+          <div class="project-tech">
+            <span class="tag">Computer Vision</span><span class="tag">Gaussian Filtering</span><span class="tag">Motion Detection</span>
+          </div>
+          <div class="project-links"></div>
+        </div>
+      </div>
+
+      <!-- Air Quality -->
+      <div class="project-card" data-tags="ml data-eng">
+        <div class="project-thumb"><div class="project-thumb-placeholder">AQ</div></div>
+        <div class="project-body">
+          <p class="project-date">2024</p>
+          <h3 class="project-title">Air Quality Prediction</h3>
+          <p class="project-desc">Predicting air quality levels using machine learning models based on environmental and meteorological data.</p>
+          <div class="project-tech">
+            <span class="tag">Python</span><span class="tag">ML</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vaishnavi-1328/Airquality_pred" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GCN -->
+      <div class="project-card" data-tags="ml">
+        <div class="project-thumb"><div class="project-thumb-placeholder">GCN</div></div>
+        <div class="project-body">
+          <p class="project-date">2024</p>
+          <h3 class="project-title">Graph Convolutional Network</h3>
+          <p class="project-desc">Implementation of GCNs for learning on graph-structured data and network analysis.</p>
+          <div class="project-tech">
+            <span class="tag">GCN</span><span class="tag">PyTorch</span><span class="tag">Deep Learning</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vaishnavi-1328/Network-graph" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Agentic Blogging -->
+      <div class="project-card" data-tags="nlp ml">
+        <div class="project-thumb"><div class="project-thumb-placeholder">AB</div></div>
+        <div class="project-body">
+          <p class="project-date">2025</p>
+          <h3 class="project-title">Agentic Blogging Assistant</h3>
+          <p class="project-desc">AI-powered blogging assistant automating content creation, editing, and publishing workflows using agentic AI.</p>
+          <div class="project-tech">
+            <span class="tag">LLM</span><span class="tag">Agentic AI</span><span class="tag">NLP</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vaishnavi-1328/Agentic-Blogging-Assistant" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Advocate -->
+      <div class="project-card" data-tags="nlp ml">
+        <div class="project-thumb"><div class="project-thumb-placeholder">Adv</div></div>
+        <div class="project-body">
+          <p class="project-date">2025</p>
+          <h3 class="project-title">Advocate — Customised Ads Generator</h3>
+          <p class="project-desc">AI platform automating market research, marketing strategy development, and advertisement generation through specialised AI agents.</p>
+          <div class="project-tech">
+            <span class="tag">Azure OpenAI</span><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Streamlit</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/phanikiran1169/Advocate" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stock Market -->
+      <div class="project-card" data-tags="ml data-eng">
+        <div class="project-thumb"><div class="project-thumb-placeholder">SM</div></div>
+        <div class="project-body">
+          <p class="project-date">2024</p>
+          <h3 class="project-title">Stock Market Value Prediction</h3>
+          <p class="project-desc">Combined historical data, seasonality detection, sentiment analysis, and time-series models (LSTM, ARIMA, SARIMA) for real-time stock analysis.</p>
+          <div class="project-tech">
+            <span class="tag">LSTM</span><span class="tag">ARIMA</span><span class="tag">Sentiment Analysis</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vaishnavi-1328/CMSE_project" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills" class="section-alt">
+  <div class="container">
+    <p class="section-eyebrow">Skills</p>
+    <h2 class="section-heading">Technical Expertise</h2>
+
+    <div class="skills-table" style="max-width:760px;">
+      <div class="skill-row">
+        <span class="skill-category-name">Programming &amp; Data</span>
+        <span class="skill-items">Python, SQL, R, pandas, NumPy</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-category-name">ML &amp; AI</span>
+        <span class="skill-items">PyTorch, TensorFlow, Scikit-learn, Deep Learning, LLMs</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-category-name">Data Engineering</span>
+        <span class="skill-items">ETL/ELT, PySpark, Azure Databricks, MLflow, CI/CD</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-category-name">Cloud &amp; Tools</span>
+        <span class="skill-items">Azure, GCP, Docker, Git, Apache Spark</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-category-name">Visualisation</span>
+        <span class="skill-items">Tableau, Power BI, matplotlib, seaborn</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-category-name">Statistical Methods</span>
+        <span class="skill-items">Regression, Statistical Inference, Causal Inference, Bayesian Analysis</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PUBLICATIONS ===================== -->
+<section id="publications">
+  <div class="container">
+    <p class="section-eyebrow">Research</p>
+    <h2 class="section-heading">Publications</h2>
+
+    <div class="pub-list" style="max-width:720px;">
+
+      <div class="pub-item">
+        <h3 class="pub-title">Security and Privacy in 5G-Enabled Internet of Things: A Data Analysis Perspective</h3>
+        <p class="pub-meta">Springer International Publishing &nbsp;·&nbsp; 2021</p>
+        <a href="https://link.springer.com/chapter/10.1007/978-3-030-67490-8_12" target="_blank" rel="noopener" class="pub-link">Read paper →</a>
+      </div>
+
+      <div class="pub-item">
+        <h3 class="pub-title">Automated Supply Chain Management System</h3>
+        <p class="pub-meta">GIJET — Grenze International Journal of Engineering and Technology &nbsp;·&nbsp; 2023</p>
+        <a href="https://openurl.ebsco.com/EPDB%3Agcd%3A11%3A26940731/detailv2?sid=ebsco%3Aplink%3Ascholar&id=ebsco%3Agcd%3A162319861&crl=c&link_origin=www.google.com" target="_blank" rel="noopener" class="pub-link">Read paper →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RECOMMENDATIONS ===================== -->
+<section id="recommendations" class="section-alt">
+  <div class="container">
+    <p class="section-eyebrow">Testimonials</p>
+    <h2 class="section-heading">Recommendations</h2>
+
+    <div class="recs-grid">
+
+      <div class="rec-card">
+        <p class="rec-text">"Vaishnavi has proved to be an ambitious student in not just academics but is a person with a positive attitude and a helpful nature. For my understanding, she is very skillful and she works hard to complete her tasks on time."</p>
+        <p class="rec-author-name">Mani Sekhar</p>
+        <p class="rec-author-title">Professor, MSRIT</p>
+      </div>
+
+      <div class="rec-card">
+        <p class="rec-text">"As a student she showed great perseverance towards learning. I have observed her curiosity to explore new subjects outside her curriculum. She contributed to developing the major part of the supply chain project — the research paper was accepted for the ComNet2022-523 conference (Scopus). As a mentor, I affirm that she works hard to meet all her deadlines and complete work without glitches."</p>
+        <p class="rec-author-name">Sumana M</p>
+        <p class="rec-author-title">Professor, MSRIT</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BLOGS ===================== -->
+<section id="blogs">
+  <div class="container">
+    <p class="section-eyebrow">Writing</p>
+    <h2 class="section-heading">Blog Posts</h2>
+
+    <div class="blogs-grid">
+
+      <a href="https://medium.com/@vaishnavi.sundaraganapathi1328/rag-explained-the-open-book-exam-for-language-models-d2739f7cd7e3" target="_blank" rel="noopener" class="blog-card">
+        <div class="blog-thumb"><img src="assets/blogs/rag.png" alt="RAG Explained" /></div>
+        <div class="blog-body">
+          <p class="blog-title">RAG Explained</p>
+          <span class="blog-cta">Read on Medium →</span>
+        </div>
+      </a>
+
+      <a href="https://medium.com/@vaishnavi.sundaraganapathi1328/sift-a-masterclass-in-modern-image-feature-matching-baeb7ca0f344" target="_blank" rel="noopener" class="blog-card">
+        <div class="blog-thumb"><img src="assets/blogs/sift.png" alt="SIFT" /></div>
+        <div class="blog-body">
+          <p class="blog-title">SIFT: Image Feature Matching</p>
+          <span class="blog-cta">Read on Medium →</span>
+        </div>
+      </a>
+
+      <a href="https://medium.com/@vaishnavi.sundaraganapathi1328/beginners-guide-to-gan-s-aece76394215" target="_blank" rel="noopener" class="blog-card">
+        <div class="blog-thumb"><img src="assets/blogs/gans.png" alt="GANs" /></div>
+        <div class="blog-body">
+          <p class="blog-title">Beginner's Guide to GANs</p>
+          <span class="blog-cta">Read on Medium →</span>
+        </div>
+      </a>
+
+      <a href="https://medium.com/@vaishnavi.sundaraganapathi1328/a-detailed-journey-towards-understanding-multihead-attention-26902c13b598" target="_blank" rel="noopener" class="blog-card">
+        <div class="blog-thumb"><img src="assets/blogs/attention.png" alt="Multihead Attention" /></div>
+        <div class="blog-body">
+          <p class="blog-title">Understanding Multihead Attention</p>
+          <span class="blog-cta">Read on Medium →</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section-alt">
+  <div class="container" style="max-width:600px; text-align:center;">
+    <p class="section-eyebrow">Contact</p>
+    <h2 class="section-heading" style="margin-bottom:16px;">Get in Touch</h2>
+    <p style="font-size:0.95rem; color:var(--text-muted); line-height:1.75; margin-bottom:32px;">
+      Open to Data Science, ML Engineering, and Research roles. Feel free to reach out if you'd like to connect.
+    </p>
+    <a href="mailto:svaishna@msu.edu" class="btn-primary" style="display:inline-block; margin-bottom:32px;">svaishna@msu.edu</a>
+    <div style="display:flex; justify-content:center; gap:24px; flex-wrap:wrap;">
+      <a href="https://www.linkedin.com/in/vaishnavisundaraganapathi/" target="_blank" rel="noopener" class="btn-text">LinkedIn →</a>
+      <a href="https://github.com/vaishnavi-1328" target="_blank" rel="noopener" class="btn-text">GitHub →</a>
+      <a href="https://medium.com/@vaishnavi.sundaraganapathi1328" target="_blank" rel="noopener" class="btn-text">Medium →</a>
+      <a href="https://drive.google.com/file/d/18XCnhKpGBuFOyPkQ66X84FI668Jf3Fna/view?usp=drive_link" target="_blank" rel="noopener" class="btn-text">Resume →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-left">
+      <p class="footer-name">Vaishnavi Sundaraganapathi</p>
+      <p>Data Scientist &amp; ML Engineer · Michigan, USA</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/vaishnavisundaraganapathi/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5V8h3v11zM6.5 6.73C5.53 6.73 4.75 5.95 4.75 5s.78-1.73 1.75-1.73S8.25 4.05 8.25 5s-.78 1.73-1.75 1.73zM20 19h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.88 0-2.16 1.46-2.16 2.97V19h-3V8h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V19z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://github.com/vaishnavi-1328" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a href="mailto:svaishna@msu.edu">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Email
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ===== Navbar scroll =====
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// ===== Mobile menu =====
+const toggle = document.getElementById('navToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+function closeMobileMenu() {
+  toggle.classList.remove('open');
+  mobileMenu.classList.remove('open');
+}
+
+// ===== Active nav link on scroll =====
+const sections = document.querySelectorAll('section[id]');
+const navAnchors = document.querySelectorAll('.nav-links a');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navAnchors.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+      });
+    }
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+sections.forEach(s => observer.observe(s));
+
+// ===== Project filter =====
+const filterBtns = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    projectCards.forEach(card => {
+      if (filter === 'all') {
+        card.classList.remove('hidden');
+      } else {
+        const tags = card.dataset.tags ? card.dataset.tags.split(' ') : [];
+        card.classList.toggle('hidden', !tags.includes(filter));
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>
